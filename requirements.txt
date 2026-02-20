@@ -1,0 +1,8 @@
+pandas
+openpyxl
+numpy
+faiss-cpu
+fastapi
+uvicorn
+sentence-transformers 
+torch
